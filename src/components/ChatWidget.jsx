@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowUp, MessageCircle, RotateCcw, Sparkles, X } from 'lucide-react';
 
@@ -73,18 +74,35 @@ const MessageText = ({ content }) => {
 
       const href = link ? link[2] : bareUrl[1];
       const trailing = link ? '' : bareUrl[2];
-
-      nodes.push(
-        <a
-          key={key}
-          href={href}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-accent underline decoration-accent/40 underline-offset-2 transition-colors hover:text-white"
-        >
-          {link ? link[1] : href}
-        </a>
+      const label = link ? link[1] : href;
+      const internalMatch = href.match(
+        /^https?:\/\/(?:www\.)?nexavanta\.me\/?(?:#\/)?(about|team|services|projects|clients|enamalio|careers|contact)?\/?$/i
       );
+
+      if (internalMatch) {
+        const routePath = internalMatch[1] ? `/${internalMatch[1].toLowerCase()}` : '/';
+        nodes.push(
+          <Link
+            key={key}
+            to={routePath}
+            className="text-accent underline decoration-accent/40 underline-offset-2 transition-colors hover:text-white"
+          >
+            {label}
+          </Link>
+        );
+      } else {
+        nodes.push(
+          <a
+            key={key}
+            href={href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent underline decoration-accent/40 underline-offset-2 transition-colors hover:text-white"
+          >
+            {label}
+          </a>
+        );
+      }
 
       if (trailing) {
         nodes.push(trailing);
