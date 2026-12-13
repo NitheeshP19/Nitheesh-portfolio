@@ -1,6 +1,33 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Github, Linkedin } from 'lucide-react';
+import SEO from './SEO';
+
+const teamStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  mainEntity: {
+    '@type': 'Person',
+    name: 'Nitheesh P',
+    alternateName: ['Nitheesh', 'NitheeshP19'],
+    jobTitle: 'Founder & Full-Stack Developer',
+    worksFor: {
+      '@type': 'Organization',
+      name: 'Nexavanta Tech Solutions',
+      url: 'https://nexavanta.me/',
+    },
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Coimbatore',
+      addressRegion: 'Tamil Nadu',
+      addressCountry: 'IN',
+    },
+    sameAs: [
+      'https://github.com/NitheeshP19',
+      'https://www.linkedin.com/in/nitheesh-p-85ab85370/',
+    ],
+  },
+};
 
 const founders = [
   {
@@ -21,6 +48,14 @@ const founders = [
 
 const Team = () => (
   <section id="team" className="pt-28 pb-20 min-h-[calc(100vh-80px)] relative overflow-hidden">
+    <SEO
+      title="Nitheesh P & Nagarajan M — Founders | Nexavanta Tech Solutions"
+      description="Meet Nitheesh P (Founder) and Nagarajan M (Co-Founder) of Nexavanta Tech Solutions in Coimbatore, building full-stack web applications, Enamalio, and digital growth systems."
+      keywords="Nitheesh P, Nitheesh P Coimbatore, Nitheesh P Nexavanta, Nagarajan M, Nexavanta Tech Solutions Founders"
+      canonical="https://nexavanta.me/#/team"
+      ogImage="https://nexavanta.me/favicon.png"
+      structuredData={teamStructuredData}
+    />
     <div className="max-w-4xl mx-auto px-6 relative z-10">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
