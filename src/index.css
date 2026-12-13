@@ -6,11 +6,12 @@
 
 @layer base {
   html {
+    @apply bg-dark text-white overflow-x-clip;
     scroll-padding-top: 80px;
   }
 
   body {
-    @apply bg-dark text-white antialiased overflow-x-hidden;
+    @apply bg-dark text-white antialiased overflow-x-clip;
     font-family: "Inter", sans-serif;
   }
 

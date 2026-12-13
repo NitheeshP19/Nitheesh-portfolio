@@ -1,7 +1,7 @@
 import React, { Suspense } from 'react';
 import { Link } from 'react-router-dom';
 import { Canvas } from '@react-three/fiber';
-import { Environment, Float } from '@react-three/drei';
+import { Float } from '@react-three/drei';
 import { motion } from 'framer-motion';
 import {
   ArrowRight,
@@ -89,16 +89,14 @@ const growthBars = [
 
 const Hero = () => {
   return (
-    <div className="relative w-full overflow-hidden">
+    <div className="relative w-full overflow-x-clip">
       {/* Hero Banner */}
       <section id="home" className="relative min-h-screen w-full overflow-hidden flex items-center justify-center">
         {/* 3D Background Layer */}
-        <div className="absolute inset-0 z-0">
-          <Canvas camera={{ position: [0, 0, 5], fov: 45 }} dpr={[1, 2]}>
+        <div className="absolute inset-0 z-0 pointer-events-none">
+          <Canvas camera={{ position: [0, 0, 5], fov: 45 }} dpr={[1, 1.5]}>
             <Suspense fallback={null}>
-              <Environment preset="city" />
-
-              <ambientLight intensity={0.5} />
+              <ambientLight intensity={0.6} />
               <pointLight position={[10, 10, 10]} intensity={1} color="#4299e1" />
               <pointLight position={[-10, -10, -10]} intensity={1} color="#ed64a6" />
 
@@ -218,7 +216,7 @@ const Hero = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ delay: idx * 0.08 }}
-                className="rounded-2xl bg-white/[0.03] border border-white/10 backdrop-blur-md p-6 hover:border-primary/40 transition-colors"
+                className="rounded-2xl bg-slate-900/80 border border-white/10 p-6 hover:border-primary/40 transition-colors"
               >
                 <div
                   className={`text-3xl md:text-4xl font-bold font-heading bg-gradient-to-r ${metric.accent} bg-clip-text text-transparent mb-2`}
@@ -240,7 +238,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 28 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
-            className="relative rounded-3xl bg-gradient-to-br from-white/[0.06] via-white/[0.03] to-primary/10 border border-white/10 backdrop-blur-xl p-8 md:p-12 overflow-hidden"
+            className="relative rounded-3xl bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-primary/15 border border-white/10 p-8 md:p-12 overflow-hidden"
           >
             <div className="absolute -top-24 -right-24 w-72 h-72 bg-cyan-500/15 rounded-full blur-3xl pointer-events-none"></div>
             <div className="absolute -bottom-24 -left-24 w-72 h-72 bg-purple-500/15 rounded-full blur-3xl pointer-events-none"></div>
@@ -382,7 +380,7 @@ const Hero = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.2 }}
                   transition={{ delay: idx * 0.08 }}
-                  className="group rounded-2xl bg-white/[0.03] border border-white/10 backdrop-blur-md p-7 hover:border-primary/40 transition-all flex flex-col justify-between"
+                  className="group rounded-2xl bg-slate-900/80 border border-white/10 p-7 hover:border-primary/40 transition-all flex flex-col justify-between"
                 >
                   <div>
                     <div className="w-12 h-12 rounded-xl bg-primary/15 border border-primary/30 text-primary flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
@@ -415,7 +413,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
-            className="rounded-3xl bg-gradient-to-r from-primary/15 via-white/[0.04] to-secondary/15 border border-white/10 backdrop-blur-xl p-8 md:p-12 text-center"
+            className="rounded-3xl bg-gradient-to-r from-primary/20 via-slate-900/90 to-secondary/20 border border-white/10 p-8 md:p-12 text-center"
           >
             <h2 className="text-3xl md:text-4xl font-bold font-heading text-white mb-4">
               Ready to build your next growth engine?
