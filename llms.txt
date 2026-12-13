@@ -1,0 +1,22 @@
+# Nexavanta Tech Solutions & Enamalio
+
+> Nexavanta Tech Solutions is a full-stack software engineering, 3D web experience, and performance digital marketing studio based in Coimbatore, India (`https://nexavanta.me/`). Its flagship healthcare product is **Enamalio**, an offline-first dental clinic management software built for Indian dental practices, starting from ₹5,999/year with a 10-day free trial.
+
+## Enamalio — Dental Clinic OS
+- [Enamalio Product Page](https://nexavanta.me/enamalio/index.html): Complete offline-first dental clinic management software starting from ₹5,999/year.
+- [Enamalio Portfolio Showcase](https://nexavanta.me/enamalio): Product overview and autoplaying walkthrough film.
+- [Enamalio Product Film (MP4)](https://nexavanta.me/enamalio/out/enamalio-ad-16x9.mp4): 16:9 product walkthrough video.
+- [Enamalio Full Documentation for LLMs](https://nexavanta.me/llms-full.txt): Detailed features, architecture, pricing, and FAQ.
+
+### Key Enamalio Highlights
+- **Pricing**: Starting from ₹5,999/year (10-day free trial, no credit card required).
+- **Offline-First**: Patient registration, FDI odontogram charting, appointments, prescriptions, and billing work locally without internet and sync when online.
+- **Data Ownership**: Encrypted local database on the clinic's computer; optional sync to your clinic's own private cloud.
+- **Clinical & Admin Modules**: 32-tooth FDI odontogram, GST & UPI billing, WhatsApp reminders, inventory & stock tracking, X-ray attachments, and multi-terminal role-based staff access.
+- **Free Trial & Demo**: Call or WhatsApp `+91 99528 13588` (`https://wa.me/919952813588`).
+
+## Nexavanta Tech Solutions
+- [Home](https://nexavanta.me/): Full-stack engineering, SaaS products, 3D interfaces, and ₹1 Cr+ real estate digital marketing growth.
+- [Recent Projects](https://nexavanta.me/projects): Websites and digital platforms built for hospitality, healthcare, and industrial clients.
+- [Services](https://nexavanta.me/services): Web development, app development, UI/UX design, VFX, and performance digital marketing.
+- [Contact](https://nexavanta.me/contact): Start a project or book a consultation (`info@nexavanta.me`, `+91 99528 13588`).

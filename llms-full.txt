@@ -1,0 +1,62 @@
+# Enamalio — Complete Product & SEO Reference
+
+> **Enamalio** is an offline-first dental clinic management software (Dental Clinic OS) developed by **Nexavanta Tech Solutions** (`https://nexavanta.me/`). Designed specifically for Indian dental clinics, Enamalio combines patient management, FDI odontogram charting, appointments, GST/UPI billing, inventory, X-rays, and staff role management in a fast desktop application starting from **₹5,999/year** with a **10-day free trial**.
+
+- **Official Page**: https://nexavanta.me/enamalio/index.html
+- **Portfolio Showcase**: https://nexavanta.me/enamalio
+- **Product Walkthrough Video**: https://nexavanta.me/enamalio/out/enamalio-ad-16x9.mp4
+- **Book a Demo / Start Free Trial (WhatsApp)**: https://wa.me/919952813588
+- **Phone**: +91 99528 13588
+- **Email**: info@nexavanta.me
+
+---
+
+## Core Modules & Capabilities
+
+1. **Patient Records & Search**: Instant local search across 1,00,000+ patient profiles, medical alerts, allergies, and visit history.
+2. **Interactive FDI Odontogram & Clinical Charting**: 32-tooth surface-level charting (mesial, distal, buccal, lingual, occlusal, incisal) with append-only clinical history linked directly to treatments, billing, and follow-ups.
+3. **Appointments & Follow-Ups**: Daily chair schedule, confirmation status tracking, and WhatsApp follow-up reminders.
+4. **Billing, Receipts & UPI**: Itemized treatment invoices, GST-ready receipts, partial payments, and UPI/cash/card tracking.
+5. **Prescriptions & X-Ray Attachments**: Fast digital prescriptions and local image/radiograph storage.
+6. **Inventory & Stock Management**: Track dental consumables, batch alerts, and supplier usage.
+7. **Multi-Terminal Team & Role-Based Access**: Owner, dentist, receptionist, accountant, and read-only permissions across the clinic's local network.
+8. **Offline-First & Clinic-Owned Cloud Sync**: Runs 100% offline on an encrypted local database with verified backups. Optional cloud sync connects to your clinic's own private cloud—no shared central vendor database.
+
+---
+
+## Pricing
+
+- **Starting from ₹5,999/year** for the clinic suite.
+- **10-day free trial** with no credit card required and no lock-in.
+- Custom options available as clinics grow.
+
+---
+
+## Frequently Asked Questions
+
+**Does Enamalio really start from ₹5,999 per year?**
+Yes — plans start from ₹5,999/year for the clinic suite, with custom options as your clinic grows. Start with a 10-day free trial before paying anything.
+
+**Does it work without internet?**
+Completely. Patient registration, search, charting, appointments, prescriptions, and billing all run on your computer's local database. Changes queue up and sync automatically when you're back online.
+
+**Where is my patient data stored?**
+On your clinic's computer, in an encrypted local database with verified backups. If you turn on cloud sync, your data goes to your clinic's own private cloud — a cloud you create and control. Enamalio does not operate a shared central patient database.
+
+**Do I need to pay extra for cloud storage?**
+No vendor markup, ever. You can run fully offline with no cloud cost. If you choose sync, it connects to your clinic's own private cloud with zero vendor lock-in.
+
+**Can my whole team use it?**
+Yes. Enamalio supports multiple terminals and role-based access — owner, dentist, receptionist, accountant, and read-only — on the clinic's own network.
+
+**What happens to my data if my license expires?**
+Nothing is deleted. An expired license pauses access to the app, while every patient record, invoice, X-ray, and backup remains safely on your computer.
+
+**Can Enamalio help migrate from existing dental software?**
+Yes. The team helps set up your clinic, treatment catalogue, staff, and workflows, and guides you through migrating existing patient records via WhatsApp (+91 99528 13588).
+
+---
+
+## About Nexavanta Tech Solutions
+
+Nexavanta Tech Solutions (Coimbatore, Tamil Nadu, India) builds full-stack web applications, SaaS products (including Enamalio), 3D web experiences, and ROI-focused digital marketing campaigns — including generating ₹1 Crore+ in revenue for a real estate client through Meta & Google Ads, landing page optimization, and automated lead funnels.
