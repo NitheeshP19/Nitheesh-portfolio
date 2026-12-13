@@ -13,6 +13,7 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import SkyBackground from './components/VFX/SkyBackground';
 import ScrollProgress from './components/VFX/ScrollProgress';
+import ChatWidget from './components/ChatWidget';
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -74,6 +75,7 @@ function App() {
       </main>
 
       <Footer />
+      <ChatWidget />
     </div>
   );
 }
