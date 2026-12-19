@@ -7,7 +7,7 @@ const Testimonials = () => {
     {
       name: "Arun Kumar",
       rating: 5,
-      text: "Nitheesh delivered an amazing website for my business. Very professional and always available for support. Highly recommended!",
+      text: "Nexavanta delivered an amazing website for my business. Very professional and always available for support. Highly recommended!",
       project: "Web Development"
     },
     {
