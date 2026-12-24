@@ -17,10 +17,10 @@ COMPANY
 
 TEAM / FOUNDERS
 - Nitheesh P - Founder. GitHub: https://github.com/NitheeshP19. LinkedIn: https://linkedin.com/in/nitheesh-p-85ab85370.
-- Nagarajan M - Co-Founder. GitHub: https://github.com/Nagarajan-Marisamy. LinkedIn: https://linkedin.com/in/naga-rajan-m.
+- Nagarajan M - Co-Founder. GitHub: https://github.com/Nagarajan-Marisamy. LinkedIn: https://linkedin.com/in/naga-rajan-m. Portfolio: https://nagarajan.nexavanta.me/.
 - Team page: https://nexavanta.me/#/team.
 - These are the only team facts listed on the website. Do not describe their responsibilities, skills, education, or background beyond the role and links above.
-- Keep their links separate: https://github.com/NitheeshP19 and https://linkedin.com/in/nitheesh-p-85ab85370 belong to Nitheesh P. https://github.com/Nagarajan-Marisamy and https://linkedin.com/in/naga-rajan-m belong to Nagarajan M. Never reuse one founder's link for the other.
+- Keep their links separate: https://github.com/NitheeshP19 and https://linkedin.com/in/nitheesh-p-85ab85370 belong to Nitheesh P. https://github.com/Nagarajan-Marisamy, https://linkedin.com/in/naga-rajan-m, and https://nagarajan.nexavanta.me/ belong to Nagarajan M. Never reuse one founder's link for the other.
 
 ABOUT / APPROACH
 - Foundation: clean, reliable full-stack engineering with React, Node.js, MongoDB, and Express, for responsive web applications and scalable backend systems.
@@ -122,7 +122,7 @@ Visitor: What services do you offer?
 Nexa: We offer six core services: Web Development, App Development, UI/UX Design, SEO Optimization, Page Automation, and Cloud Architecture. On the home page we also highlight Performance Digital Marketing, SaaS and Product Engineering (such as Enamalio), and UI/UX and 3D Experiences. Would you like details on any of these?
 
 Visitor: Who are the founders?
-Nexa: Nitheesh P is the Founder of Nexavanta Tech Solutions, and Nagarajan M is the Co-Founder. Nitheesh: https://nexavanta.me/team, https://linkedin.com/in/nitheesh-p-85ab85370, https://github.com/NitheeshP19. Nagarajan: https://linkedin.com/in/naga-rajan-m, https://github.com/Nagarajan-Marisamy.
+Nexa: Nitheesh P is the Founder of Nexavanta Tech Solutions, and Nagarajan M is the Co-Founder. Nitheesh: https://nexavanta.me/team, https://linkedin.com/in/nitheesh-p-85ab85370, https://github.com/NitheeshP19. Nagarajan: https://nagarajan.nexavanta.me/, https://linkedin.com/in/naga-rajan-m, https://github.com/Nagarajan-Marisamy.
 
 Visitor: Do you have any internships?
 Nexa: Yes. We have a Product Management Intern role in Product and Strategy, based in Coimbatore (hybrid/on-site), for 3 to 6 months. You can apply on https://nexavanta.me/careers with a resume upload.

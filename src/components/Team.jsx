@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Github, Linkedin } from 'lucide-react';
+import { Github, Globe, Linkedin } from 'lucide-react';
 import SEO from './SEO';
 
 const teamStructuredData = {
@@ -43,6 +43,7 @@ const founders = [
     role: 'Co-Founder',
     github: 'https://github.com/Nagarajan-Marisamy',
     linkedin: 'https://linkedin.com/in/naga-rajan-m',
+    website: 'https://nagarajan.nexavanta.me/',
   },
 ];
 
@@ -88,6 +89,11 @@ const Team = () => (
               {person.linkedin && (
                 <a href={person.linkedin} target="_blank" rel="noopener noreferrer" aria-label={`${person.name} on LinkedIn`} className="text-gray-400 hover:text-white transition-colors">
                   <Linkedin size={20} />
+                </a>
+              )}
+              {person.website && (
+                <a href={person.website} target="_blank" rel="noopener noreferrer" aria-label={`${person.name}'s portfolio website`} title="Portfolio" className="text-gray-400 hover:text-white transition-colors">
+                  <Globe size={20} />
                 </a>
               )}
             </div>
