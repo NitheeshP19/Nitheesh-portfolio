@@ -82,7 +82,7 @@ const Team = () => (
             </div>
             <h3 className="text-xl font-bold font-heading text-white">{person.name}</h3>
             <p className="text-primary font-medium mb-5">{person.role}</p>
-            <div className="flex justify-center gap-4">
+            <div className="flex items-center justify-center gap-4">
               <a href={person.github} target="_blank" rel="noopener noreferrer" aria-label={`${person.name} on GitHub`} className="text-gray-400 hover:text-white transition-colors">
                 <Github size={20} />
               </a>
@@ -92,8 +92,16 @@ const Team = () => (
                 </a>
               )}
               {person.website && (
-                <a href={person.website} target="_blank" rel="noopener noreferrer" aria-label={`${person.name}'s portfolio website`} title="Portfolio" className="text-gray-400 hover:text-white transition-colors">
+                <a
+                  href={person.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${person.name}'s portfolio website`}
+                  title="Portfolio"
+                  className="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-white transition-colors"
+                >
                   <Globe size={20} />
+                  <span>Portfolio</span>
                 </a>
               )}
             </div>

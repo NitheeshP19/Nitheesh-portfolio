@@ -15,6 +15,10 @@
 - **Clinical & Admin Modules**: 32-tooth FDI odontogram, GST & UPI billing, WhatsApp reminders, inventory & stock tracking, X-ray attachments, and multi-terminal role-based staff access.
 - **Free Trial & Demo**: Call or WhatsApp `+91 99528 13588` (`https://wa.me/919952813588`).
 
+## Founders & Leadership
+- **Nitheesh P** — Founder | [GitHub](https://github.com/NitheeshP19) | [LinkedIn](https://www.linkedin.com/in/nitheesh-p-85ab85370/)
+- **Nagarajan M** — Co-Founder | [Portfolio](https://nagarajan.nexavanta.me/) | [LinkedIn](https://linkedin.com/in/naga-rajan-m) | [GitHub](https://github.com/Nagarajan-Marisamy)
+
 ## Nexavanta Tech Solutions
 - [Home](https://nexavanta.me/): Full-stack engineering, SaaS products, 3D interfaces, and ₹1 Cr+ real estate digital marketing growth.
 - [Team](https://nexavanta.me/#/team): Meet the founders of Nexavanta Tech Solutions.
